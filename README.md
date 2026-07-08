@@ -1,15 +1,21 @@
 # Laptop Keyboard Comparison Data Analysis
-### 953327 Sec.701 Software Metrics
 Virawit Kongthong 672115045
 Nattaphat Chakuruang 672115016
 Thrinappop Srisomboon 672115019
 
 ---
 
-## Setup Instructions
-1. Download libraries
-    ``` bash
-    pip install pandas numpy matplotlib seaborn scipy
-    ```
+## Purpose
+Analyzing WPM and accuracy across different devices and processors for **953327 Sec.701 Software Metrics**.
+
+---
+
+## Setup
+**1. Download dependencies**
+``` bash
+pip install -r requirements.txt
+ ```
+**2. Place your `data.csv` in data/ folder**
+**3. `Run python analysis_script.py`**
 
 
