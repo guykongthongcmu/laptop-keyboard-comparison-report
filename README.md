@@ -52,7 +52,7 @@ This means `pip` and `python3` are pointing at two different Python installation
 - Note: if you're on a Homebrew-managed Python, a bare `pip install <pkg>` may also fail with an "externally-managed-environment" error (PEP 668). Using a venv (above) avoids this entirely — don't use `--break-system-packages` unless you know what you're doing.
 
 ## AI Usage
-## 1. Model: Claude Sonnet 5 Medium Effort
+## 1. (Guy) Model: Claude Sonnet 5 Medium Effort
 Prompt: 'my program is having trouble with the pandas installation could you have a look and help me troubleshoot this problem?'
 Response: 'Root cause: pip and python3 were pointing at two different Python installs (Homebrew's 3.14 vs. python.org framework's 3.12). Pandas installed fine into the 3.12 site-packages, but your script ran under 3.14, which had nothing installed.
 
@@ -69,7 +69,7 @@ python comparison_and_visualization.py
 
 README updated with a new troubleshooting entry (#2) explaining the multiple-Python-installs issue, how to detect it, and the venv fix — plus updated the Setup section to create/activate the venv as step 1, so future group members (or future you) don't hit this.'
 
-## 2. Prompt: 
+## 2. (Guy) Prompt: 
            Type          │                      Shows                       │
 ├────────────────────────┼──────────────────────────────────────────────────┤
 │ Bar chart              │ Average WPM per device                           │
